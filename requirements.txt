@@ -1,0 +1,12 @@
+# Core SDN controller (Python 3.9 compatible)
+ryu==4.34
+eventlet==0.30.2
+greenlet==2.0.2
+setuptools
+
+# Machine Learning & Data Processing
+scikit-learn==1.6.1
+joblib==1.5.3
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1

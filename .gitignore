@@ -1,0 +1,37 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs
+*.log
+/tmp/*.log
+
+# Raw / large external dataset archives (keep compact synthetic data/sdn_flows.csv
+# and trained models/best_sdn_ids.joblib + models/label_encoder.joblib tracked)
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.pcap
+*.pcapng
+data/Normal_data.csv
+data/OVS.csv
+data/metasploitable-2.csv
+data/*InSDN*.csv
