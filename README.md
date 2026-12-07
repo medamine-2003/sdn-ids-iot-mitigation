@@ -244,4 +244,5 @@ mininet> att1 nmap -sS -T3 -p 1-1024 --max-rate 150 10.0.0.5
 | **ICMP Volumetric Flood** | `att1` (`s2`) → `srv1` (`s1`) | Random Forest ML | `DoS` | **~27–47 ms** | `priority=100` DROP `(10.0.0.6 → 10.0.0.5)`, `idle_timeout=30s` | `att1` **100% dropped**; `h1`/`iot1` **0% loss** |
 | **Multi-Source DDoS** | `att1` + `h2` (`s2`) → `srv1` (`s1`) | Random Forest ML | `DoS` / `DDoS` | **~27–47 ms** | Pair-specific `priority=100` DROPs for both `(10.0.0.6 → 10.0.0.5)` & `(10.0.0.2 → 10.0.0.5)` | Both attackers **100% dropped**; `h1`/`iot1` **0% loss** |
 | **Stealth SYN Port Scan (`nmap -sS`)** | `att1` (`s2`) → `srv1` (`s1`) `:1–1024` | Unique Port Aggregation (`>= 15` ports) | `Probe` | **< 1 ms** | `priority=100` DROP `(10.0.0.6 → 10.0.0.5)`, `idle_timeout=30s` | `att1` **100% dropped**; `srv1` protected from self-block |
-done By Louay Njah and Skander Hadrich
+
+### collaborators: Louay Njah and Skander Hadrich
